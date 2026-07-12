@@ -1,0 +1,6 @@
+{
+  "name": "BoxVision AI",
+  "description": "3D dimension and physical volume estimation of boxes using single 2D camera images with calibration-marker calculations and Gemini visual AI.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
